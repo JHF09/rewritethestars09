@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rewrite the Stars - A Tale of Time and Destiny</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Garamond', serif;
+            background: linear-gradient(135deg, #0f1419 0%, #1a1f2e 50%, #0f1419 100%);
+            color: #e0e0e0;
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        header {
+            background: rgba(15, 20, 25, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 2px solid rgba(100, 200, 255, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            background: linear-gradient(135deg, #64c8ff, #a0d8ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #a0a0a0;
+            font-style: italic;
+            letter-spacing: 1px;
+            animation: fadeInUp 0.8s ease-out 0.2s backwards;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .story-container {
+            background: rgba(30, 40, 55, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(100, 200, 255, 0.2);
+            border-radius: 10px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            animation: fadeIn 0.8s ease-out 0.4s backwards;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            text-align: justify;
+            color: #d0d0d0;
+            transition: all 0.3s ease;
+        }
+
+        p:hover {
+            color: #e8e8e8;
+            text-shadow: 0 0 10px rgba(100, 200, 255, 0.1);
+        }
+
+        .story-intro {
+            font-size: 1.3rem;
+            font-style: italic;
+            color: #b0d4ff;
+            margin-bottom: 2rem;
+            padding-left: 1.5rem;
+            border-left: 3px solid rgba(100, 200, 255, 0.5);
+        }
+
+        .quote {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: #64c8ff;
+            text-align: center;
+            margin: 2rem 0;
+            padding: 2rem;
+            background: rgba(100, 200, 255, 0.1);
+            border-radius: 8px;
+            border-left: 4px solid #64c8ff;
+            border-right: 4px solid #64c8ff;
+            animation: fadeIn 0.8s ease-out 0.6s backwards;
+        }
+
+        .quote::before {
+            content: '"';
+            font-size: 3rem;
+            color: rgba(100, 200, 255, 0.3);
+            position: relative;
+            top: 0.2em;
+            margin-right: 0.2em;
+        }
+
+        .quote::after {
+            content: '"';
+            font-size: 3rem;
+            color: rgba(100, 200, 255, 0.3);
+            position: relative;
+            top: 0.2em;
+            margin-left: 0.2em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #808080;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(100, 200, 255, 0.2);
+            margin-top: 3rem;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+                letter-spacing: 2px;
+            }
+
+            .story-container {
+                padding: 1.5rem;
+            }
+
+            p {
+                font-size: 1rem;
+                text-align: left;
+            }
+
+            .quote {
+                font-size: 1.2rem;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Rewrite the Stars</h1>
+        <p class="subtitle">A Tale of Time, Destiny, and Second Chances</p>
+    </header>
+
+    <main>
+        <div class="story-container">
+            <p class="story-intro">
+                In a world where the supernatural intertwines with destiny, one boy's journey to save time itself begins...
+            </p>
+
+            <p>
+                Once in a magical and mysterious world there was a boy with a family. He had one sister, a father, and a mother, but for some reason his father, mother, and sister all perished. It was due to some supernatural phenomenon. The father of that boy had a good friend who had two children—one son and one daughter. The boy, our main character, started living with them. However, the son of that man did not like him for some reason.
+            </p>
+
+            <p>
+                Then came the time when the daughter and wife of that man also died from the same mysterious cause. Our main character, the unfriendly brother, and that man went back in time using some supernatural phenomenon. After tackling many obstacles, they managed to prevent what happened in the past. But changing the past created a new future.
+            </p>
+
+            <p>
+                A light flashed. The world changed. It became a far more peaceful place. Our main character had his family alive, and that man also had his family alive. Yet, the main character was the only one who retained his memory. Everyone else seemed to have forgotten him. He did not bother with it.
+            </p>
+
+            <p>
+                One day, he met that man again, along with his family. He spoke with him about his family being safe and his own happiness. The man then started to remember him. He asked the main character about his name. For some reason, the main character had two names. He told him the name the man knew about, and the man remembered both the past and his son. But his son did not seem happy about it. For some reason, he hated the main character more than anyone.
+            </p>
+
+            <p>
+                He then went to the time machine, thinking that since it came from the future, if he destroyed it now, the time machine would never go to the past, and the main character would be destroyed—along with many others from their city. But his motives would be justified in his mind. The main character and that man went to stop him. The world almost got destroyed due to one mistake, but the main character finally managed to save the world twice. But he fell into the time machine, and instead of time traveling forward, he went back in time, reversing time itself. The time machine was half destroyed, which is why this happened.
+            </p>
+
+            <p>
+                They returned to the time where everything was right. The main character then managed to save the world on his own, knowing what would happen on the path before him. He saved the world three times in a row. But no one had the slightest idea of it.
+            </p>
+
+            <p>
+                Time passed. He met that man again. Yet again, he asked for his name. The main character told him his current name. Just for experimental purposes, he said his real name. The man did not hear it. The main character said it was nothing to worry about.
+            </p>
+
+            <p>
+                Then his daughter came and held his hands. She said they were being late—they were attending someone's marriage ceremony. The girl asked the main character if they would one day stand side by side just like them. The main character replied:
+            </p>
+
+            <div class="quote">
+                If the stars are written by someone, then we can definitely rewrite them.
+            </div>
+
+            <p style="text-align: center; margin-top: 2rem; color: #a0a0a0; font-size: 0.9rem;">
+                ✦ ✦ ✦
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>A story about destiny, sacrifice, and the power to change fate itself.</p>
+    </footer>
+</body>
+</html>
